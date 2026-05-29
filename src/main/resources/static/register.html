@@ -1,0 +1,92 @@
+<html>
+    <head>
+        <title>Register a course</title>
+        <style>
+            body {
+                background-color: rgb(154, 216, 200);
+                text-align: center; 
+            }
+
+            form {
+                margin:  auto;
+                padding: 20px;
+                width: 400px; 
+                background-color: #fff;
+            }
+
+            input, select, button {
+                width: 90%;
+                padding: 10px;
+                margin: 10px;
+            }
+
+            button {
+                background-color: #c93f3f;
+                color: white; 
+                font-weight: bold;
+                font-size: medium;
+                cursor: pointer; 
+            }
+
+            button:hover {
+                background-color: #b664ab; 
+            }
+            #agreeCheckbox {
+                width: auto;
+            }
+        
+        </style>
+
+    </head>
+    <body>
+        <h1 style="color: rgb(0, 0, 0);">KSRCT - ADMISSION FORM :</h1>
+
+        <form action="http://127.0.0.1:8080/departments/register" method="post">
+            <label for="name">Enter your Name:</label><br>
+            <input type="text" name="name" placeholder="e.g : Dinesh kumar.b" required><br><br>
+
+            <label for="mobileNo">Enter your Mobile No:</label><br>
+            <input type="text" name="mobileNo" placeholder="e.g : 9443389482" required><br><br>
+
+            <label for="mark">Enter your cutt-off Mark:</label><br>
+            <input type="number" name="mark" placeholder="e.g : 166" required><br><br>
+
+            <label for="examNo">Enter your 12th Exam No:</label><br>
+            <input type="number" name="examNo" placeholder="e.g : 237542" required><br><br>
+
+            <label for="course">Choose a Department</label><br>
+            <select id="course" name="departmentName">
+                <option value="B.Tech CSBS">B.Tech CSBS</option>
+                <option value="B.E CSE(AIML)">B.E CSE(AIML)</option>
+                <option value="B.Tech IT">B.TECH IT</option>
+                <option value="B.E CSE">B.E CSE</option>
+                <option value="B.E MCT">B.E MCT</option>
+                <option value="B.E MECH">B.E MECH</option>
+            </select>
+            <br><br>
+            <div>
+                <input type="checkbox" id="agreeCheckbox" title="">
+                I agree to the terms and conditions
+            </div>
+                
+            <button type="submit" id="submitBtn" disabled>Submit</button>
+
+        </form>
+        <h3>Description :</h3>
+        <ul>
+            <li>You can select the department as your wish but if he mark is not enough for the department you have choosed you might be assigned to other departments</li>
+            <li>Even if the mark is not enough you still have chances to get the management seat of Department that you wished for but the fee structure might be changed </li>
+            <li>If you agree with these click the check box and submit the form</li>
+        </ul>
+        <script>
+            const checkbox = document.getElementById('agreeCheckbox');
+            const submitBtn = document.getElementById('submitBtn');
+
+            // Enable submit button only if checkbox is checked
+            checkbox.addEventListener('change', function() {
+                submitBtn.disabled = !this.checked;
+            });
+        </script>
+        <img src="K-S-R.png" alt="College image" width="800" height="300">
+    </body>
+</html>

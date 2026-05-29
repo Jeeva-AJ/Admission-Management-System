@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <script type="text/javascript" src="myscript.js"></script>
+
+        <style>
+            td{
+                background-color: rgb(244, 255, 147);
+            }
+    
+            body{
+                 background-color:rgb(154, 216, 200);
+                padding: 50px;
+            }
+        </style>
+    
+    </head>
+    <body>
+        <h1>REGISTERED STUDENTS</h1>
+        <table align="center" border="1" style="background-color:rgb(250, 193, 193);">
+            <tr align="center" style="background-color: rgb(108, 108, 247);">
+                <th width="100">reg No</th>
+                <th width="100">Name</th>
+                <th width="150">Mobile No</th>
+                <th width="50">Cut-off</th>
+                <th width="100">Exam No</th>
+                <th width="200">Department Name</th>
+            </tr>
+
+            <tbody align="center" id="enrolledtable"></tbody> <!--Table body where rows will be inserted -->
+        </table>
+
+
+        <script type="text/javascript">
+            window.onload = function(){
+                showRegisteredStudents();
+            };
+        </script>
+    </body>
+</html>
